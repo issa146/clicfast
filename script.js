@@ -11,7 +11,7 @@ let compteur = document.getElementById("compteur")
 
 btn.addEventListener('click',() => {
     count++;
-    console.log(count);
+    // console.log(count);
     compteur.textContent = count;
 })
 
